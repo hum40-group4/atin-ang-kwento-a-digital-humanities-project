@@ -57,17 +57,6 @@ kramdown:
 # For more info, refer to:
 # ~> https://jekyllrb.com/docs/collections/
 
-collections:
-  exhibits:
-    output: true
-  qatar:
-    output: true
-    layout: 'qatar_item'
-    metadata:
-      source: 'qatar.csv'
-    images:
-      source: 'raw_images/qatar'
-
 # --------------------------------------------------------------
 # SEARCH INDEX SETTINGS
 # --------------------------------------------------------------
@@ -99,24 +88,22 @@ search:
 
 menu:
   - label: 'About'
-  - label: 'Tatak Pinoy Collections'
+  - label: 'Collections'
     sub:
       - label: 'Film'
-        link: '/tatakpinoycollections/a/'
+        link: '/collections/a/'
       - label: 'Theater'
-        link: '/tatakpinoycollections/b/'
+        link: '/collections/b/'
       - label: 'Literature'
-        link: '/tatakpinoycollections/c/'
+        link: '/collections/c/'
       - label: 'Folk Tales'
-        link: '/tatakpinoycollections/d/'
+        link: '/collections/d/'
       - label: 'Komiks'
-        link: '/tatakpinoycollections/e/'
+        link: '/collections/e/'
   - label: 'Browse'
-    link: '/collection/'
+    link: '/browse/'
   - label: 'Search'
     link: '/search/'
-  - label: 'Reuse'
-    link: '/reuse/'
 
 # --------------------------------------------------------------
 # SITE FOOTER SETTINGS
