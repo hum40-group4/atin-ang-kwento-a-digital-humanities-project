@@ -19,9 +19,9 @@
 
 title:            'ATIN ANG KWENTO'
 tagline:          'A Digital Collection of Original and Underrepresented Filipino Creative Works'
-description:      'Atin ang Kwento is a digital humanities initiative designed to catalog and preserve underrepresented and original Filipino creative works, built around the same standards of description, discoverability, and rights handling that established cultural institutions use.'
-url:              'https://hum40-group4.github.io/atin-ang-kwento-a-digital-humanities-project/'
-baseurl:          '/hum40-group4'
+description:      'Atin ang Kwento is a digital humanities initiative designed to catalog and preserve underrepresented and original Filipino creative works, built around the same standards of digital humanities collection practices.'
+url:              'https://hum40-group4.github.io'
+baseurl:          '/atin-ang-kwento-a-digital-humanities-project'
 copyright:        'Example copyright org, 2023'
 logo:             '/assets/logo.png'
 default_thumb:    '/assets/default.png'
@@ -39,20 +39,20 @@ webrick:
   headers:
     'Access-Control-Allow-Origin': '*'
 kramdown:
- auto_ids:       true
- footnote_nr:    1
- entity_output:  as_char
- footnote_backlink: "&#x21a9;&#xfe0e;"
- toc_levels:     1..6
- smart_quotes:   lsquo,rsquo,ldquo,rdquo
- enable_coderay: false
+  auto_ids:       true
+  footnote_nr:    1
+  entity_output:  as_char
+  footnote_backlink: "&#x21a9;&#xfe0e;"
+  toc_levels:     1..6
+  smart_quotes:   lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
 
 
 # --------------------------------------------------------------
 # COLLECTION SETTINGS
 # --------------------------------------------------------------
 # Wax leverages Jekyll collections for much of its
-# functionality, therefor some of the keys below are from
+# functionality, therefore some of the keys below are from
 # Jekyll while others are Wax-specific.
 # For more info, refer to:
 # ~> https://jekyllrb.com/docs/collections/
@@ -60,13 +60,13 @@ kramdown:
 collections:
   exhibits:
     output: true
-  qatar: # name of collection
-    output: true # makes sure pages are output as html files
-    layout: 'qatar_item' # the layout for the pages to use
+  qatar:
+    output: true
+    layout: 'qatar_item'
     metadata:
-      source: 'qatar.csv' # path to the metadata file within `_data`
+      source: 'qatar.csv'
     images:
-      source: 'raw_images/qatar' # path to the directory of images within `_data`
+      source: 'raw_images/qatar'
 
 # --------------------------------------------------------------
 # SEARCH INDEX SETTINGS
@@ -78,11 +78,11 @@ collections:
 
 search:
   main:
-    index: '/search/index.json' # file the index will get written to
+    index: '/search/index.json'
     collections:
       qatar:
-        content: false # whether or not to index page content
-        fields: # the metadata fields to index
+        content: false
+        fields:
           - artist
           - location
           - label
@@ -105,7 +105,7 @@ menu:
         link: '/tatakpinoycollections/a/'
       - label: 'Theater'
         link: '/tatakpinoycollections/b/'
-     -  label: 'Literature'
+      - label: 'Literature'
         link: '/tatakpinoycollections/c/'
       - label: 'Folk Tales'
         link: '/tatakpinoycollections/d/'
@@ -121,7 +121,6 @@ menu:
 # --------------------------------------------------------------
 # SITE FOOTER SETTINGS
 # --------------------------------------------------------------
-#
 
 footer:
   links:
